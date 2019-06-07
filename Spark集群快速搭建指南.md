@@ -242,4 +242,4 @@ curl -XPOST http://<spark-ip>:6066/v1/submissions/kill/<driver-submission-id>
 
 
 ## 5. 其他
-其他关于如spark-streaming的使用就不在这里介绍了，希望上述的内容可以对有需求的同学带来一些帮助。毕竟这也是一个坑一个坑踩出来的经验。如需转载, 请注明链接。
+其他关于如spark-streaming的使用就不在这里介绍了，希望上述的内容可以对有需求的同学带来一些帮助，毕竟这也是一个坑一个坑踩出来的经验。如需转载, 请注明链接。
