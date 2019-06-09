@@ -7,7 +7,7 @@ spark最常见的部署方式是 **standalone** 和 **yarn**。在尝试过使�
 
 以三台位于同一局域网的 CentOS7 机器为例: 
 
-首先要做的是在三台机器上安装Java:  ```yum install java-1.8.0-openjdk.x86_64 java-1.8.0-openjdk-devel.x86_64``` 并配置一下JAVA_HOME
+首先要做的是在三台机器上安装Java:  ```yum install java-1.8.0-openjdk*``` 并配置一下JAVA_HOME
 
 然后安装Scala:  [scala下载地址](https://www.scala-lang.org/download/2.12.8.html)
 
